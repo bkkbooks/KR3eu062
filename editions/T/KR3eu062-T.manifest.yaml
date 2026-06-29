@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3eu062/T/v1
+canonical_location: https://kanripo.org/bkk/KR3eu062/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 奇正方
+  identifiers:
+    krp: KR3eu062
+  tags:
+    kr-categories: KR3eu
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eu062.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3eu062_001-T.yaml, hash: 'sha256:8fca17ce29468a17b6b98246337f9575d1e8ed96a861b4afc4b8e8c47e19a2d8'}
+table_of_contents: []
+hash: sha256:d14af78e9d58c16f3a6c6ea47dc6e4efb7bff52fe658e76766a805aac93c520b
